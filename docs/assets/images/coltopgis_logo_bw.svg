@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" data-vc-generated-classes="cls:4" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .cls-1{fill:none;stroke:#231f20;stroke-width:1.7;stroke-miterlimit:10}
+      .cls-2{fill:#231f20}
+      .cls-3{fill:none;stroke:#231f20;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+      .cls-4{fill:#ffffff}
+    </style>
+  </defs>
+  <title>coltopgis_logo_bw</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M55.908 31.426 C55.908 44.632 45.205 55.333 32 55.333 C18.797 55.333 8.092 44.632 8.092 31.426 C8.092 18.222 18.797 7.518 32 7.518 C45.205 7.518 55.908 18.222 55.908 31.426 Z" class="cls-1"/>
+    <polygon points="25.161,1.774 26.004,62.226 34.905,47.291" class="cls-2"/>
+    <polygon points="25.161,1.774 26.004,62.226 34.905,47.291" class="cls-3"/>
+    <polygon points="25.161,1.774 49.142,57.273 34.905,47.291" class="cls-4"/>
+    <polygon points="25.161,1.774 49.142,57.273 34.905,47.291" class="cls-3"/>
+  </g>
+</svg>

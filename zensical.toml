@@ -91,8 +91,8 @@ nav = [
 [project.theme]
 variant = "modern"
 language = "en"
-logo = "assets/images/logo.svg"
-favicon = "assets/images/favicon.svg"
+logo = "assets/images/coltopgis_logo.svg"
+favicon = "assets/images/coltopgis_logo_bw.svg"
 # No font from Google Fonts: the system fonts are set in extra.css.
 font = false
 # "navigation.instant" is not enabled because it needs "site_url".
