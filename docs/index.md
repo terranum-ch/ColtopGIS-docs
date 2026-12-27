@@ -12,7 +12,7 @@ ColtopGIS is a desktop geographic information system (GIS) for analyzing the sha
 [Start the tutorial](getting-started/quick-start.md){ .md-button .md-button--primary }
 [Discover the application](getting-started/application-overview.md){ .md-button }
 
-![](../assets/screenshots/all-windows.png){ width=100% }
+![Four ColtopGIS windows: the main window with a Coltop map and dip symbols, a stereonet, a terrain profile, and the Data Manager with a table of dips](assets/screenshots/all-windows.png){ width=100% }
 
 ## Find your way
 

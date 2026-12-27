@@ -36,7 +36,7 @@ The title bar shows the name of the project. The project file has the extension 
 
 ColtopGIS computes the raster and adds `terrain-coltop.c2d` to the map.
 
-![](../assets/screenshots/build-raster-dialog.png){ width=70% }
+![Build Coltop Raster dialog with the DTM file, the Coltop file, the Sharp (Zevenbergen) algorithm, and Add file to display selected](../assets/screenshots/build-raster-dialog.png){ width=70% }
 
 ## Step 3: Read the map
 
@@ -50,7 +50,7 @@ ColtopGIS computes the raster and adds `terrain-coltop.c2d` to the map.
 
 [The Coltop color scheme](../concepts/coltop-color-scheme.md) explains how to read the colors.
 
-![](../assets/screenshots/coltop-raster-map.png)
+![Coltop raster of a mountain in the main window, where each color shows the orientation of a slope](../assets/screenshots/coltop-raster-map.png)
 
 ## Step 4: Measure dips
 
@@ -67,7 +67,7 @@ Each click adds a dip symbol to the map. ColtopGIS records the dip, dip directio
 
 Because you clicked an area of uniform color, the poles form a cluster. If you measure dips on another color, you get a second cluster.
 
-![](../assets/screenshots/stereonet-first-cluster.png)
+![Stereonet window with the measured dips plotted as points on the Coltop color wheel](../assets/screenshots/stereonet-first-cluster.png)
 
 ## Step 6: Save your work
 

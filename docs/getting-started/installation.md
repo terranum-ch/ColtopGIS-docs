@@ -45,7 +45,7 @@ This page explains how to install ColtopGIS and check that it works.
     - On macOS, open the **ColtopGIS** menu and select **About**.
 3. Read the version number.
 
-![](../assets/screenshots/main-window-empty.png)
+![Main window without data, next to the About window that shows the version number](../assets/screenshots/main-window-empty.png)
 
 ## Update the application
 

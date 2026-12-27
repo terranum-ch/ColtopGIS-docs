@@ -8,7 +8,7 @@ ColtopGIS has one main window, which shows the map, and several smaller windows 
 
 ## Main window
 
-![](../assets/screenshots/main-window-annotated.png){ width=100% }
+![Main window with the toolbar at the top, the table of contents on the left, a Coltop map with dip symbols, and the status bar at the bottom](../assets/screenshots/main-window-annotated.png){ width=100% }
 
 | Area | Purpose |
 | --- | --- |
