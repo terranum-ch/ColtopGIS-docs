@@ -1,0 +1,11 @@
+[project]
+name = "coltopgis-docs"
+version = "1.2.0"
+description = "User documentation for ColtopGIS"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["zensical>=0.1.8,<0.2"]
+
+[tool.uv]
+# This repository only contains documentation: there is no Python package to build.
+package = false

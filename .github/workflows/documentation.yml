@@ -1,0 +1,67 @@
+name: Documentation
+
+on:
+  # Validate the documentation, without deploying it.
+  pull_request:
+  # Build and deploy.
+  push:
+    branches: [main]
+  # Manual run. Only runs started from main are deployed.
+  workflow_dispatch:
+
+# Default for all jobs: read the repository, nothing else.
+permissions:
+  contents: read
+
+concurrency:
+  group: documentation-${{ github.ref }}
+  # A new commit replaces the validation of a pull request, but a running deployment is never interrupted.
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    name: Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Install uv
+        # setup-uv is pinned to a commit: v10.4.2
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951
+        with:
+          python-version: "3.12"
+          enable-cache: true
+
+      - name: Install the dependencies from uv.lock
+        run: uv sync --locked
+
+      - name: Build the documentation
+        run: uv run --locked zensical build --clean --strict
+
+      - name: Upload the site
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Only this job can publish to GitHub Pages.
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5

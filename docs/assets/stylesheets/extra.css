@@ -1,0 +1,47 @@
+/*
+ * ColtopGIS documentation: colors and small adjustments.
+ * Only the theme's CSS variables are changed, so that theme updates stay easy.
+ */
+
+:root {
+  /* System fonts: no font is downloaded from a third party. */
+  --md-text-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --md-code-font: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+/* Light palette */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #0b6478;
+  --md-primary-fg-color--light: #2f8298;
+  --md-primary-fg-color--dark: #074656;
+  --md-accent-fg-color: #b3480f;
+  --md-accent-fg-color--transparent: #b3480f1a;
+  --md-typeset-a-color: #0b6478;
+}
+
+/* Dark palette */
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #5cc0d6;
+  --md-primary-fg-color--light: #8ad5e5;
+  --md-primary-fg-color--dark: #2f8298;
+  --md-primary-bg-color: #08222a;
+  --md-accent-fg-color: #ff9d5c;
+  --md-accent-fg-color--transparent: #ff9d5c1a;
+  --md-typeset-a-color: #7ccfe1;
+}
+
+/* Tables: keep the first column (names of options) readable on small screens. */
+.md-typeset table:not([class]) th:first-child,
+.md-typeset table:not([class]) td:first-child {
+  min-width: 9rem;
+}
+
+/* Color samples of the color wheel table. */
+.color-sample {
+  display: inline-block;
+  width: 1.1em;
+  height: 1.1em;
+  border: 1px solid var(--md-default-fg-color--light);
+  border-radius: 50%;
+  vertical-align: text-bottom;
+}

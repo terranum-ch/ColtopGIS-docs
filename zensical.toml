@@ -1,0 +1,148 @@
+# Configuration of the ColtopGIS documentation.
+# Reference: https://zensical.org/docs/
+
+[project]
+site_name = "ColtopGIS documentation"
+site_description = "User documentation for ColtopGIS, a desktop GIS for analyzing the slope and orientation of terrain."
+
+# "site_url" is not set because the address of the site is not known yet. All links
+# are relative, so the site works at the root of a domain and in a subdirectory.
+# Set it after the first deployment to add canonical links and a sitemap:
+# site_url = "https://<username>.github.io/<repository-name>/"
+
+docs_dir = "docs"
+site_dir = "site"
+use_directory_urls = true
+
+extra_css = ["assets/stylesheets/extra.css"]
+extra_javascript = ["assets/javascripts/mermaid-loader.js"]
+
+# Navigation: every page must be listed here.
+nav = [
+  { "Home" = "index.md" },
+  { "Getting started" = [
+    "getting-started/index.md",
+    { "Application overview" = "getting-started/application-overview.md" },
+    { "System requirements" = "getting-started/system-requirements.md" },
+    { "Installation" = "getting-started/installation.md" },
+    { "Quick start tutorial" = "getting-started/quick-start.md" },
+    { "User interface overview" = "getting-started/user-interface.md" },
+  ] },
+  { "Concepts" = [
+    "concepts/index.md",
+    { "Slope and orientation" = "concepts/slope-and-orientation.md" },
+    { "The Coltop color scheme" = "concepts/coltop-color-scheme.md" },
+    { "Stereonets" = "concepts/stereonets.md" },
+    { "Projects, layers, and data" = "concepts/projects-layers-and-data.md" },
+  ] },
+  { "How-to guides" = [
+    "guides/index.md",
+    { "Projects and layers" = [
+      { "Create, open, and save projects" = "guides/manage-projects.md" },
+      { "Link and unlink layers" = "guides/link-layers.md" },
+      { "Navigate the map" = "guides/navigate-the-map.md" },
+      { "Style layers" = "guides/style-layers.md" },
+    ] },
+    { "Orientation maps" = [
+      { "Build a Coltop raster" = "guides/build-a-coltop-raster.md" },
+      { "Adjust the colors" = "guides/adjust-the-colors.md" },
+      { "Export a colored raster" = "guides/export-a-colored-raster.md" },
+    ] },
+    { "Dips and polygons" = [
+      { "Measure dips" = "guides/measure-dips.md" },
+      { "Draw and edit polygons" = "guides/draw-polygons.md" },
+      { "Organize data into families" = "guides/organize-families.md" },
+      { "Select and delete features" = "guides/select-and-delete-features.md" },
+      { "Import dips" = "guides/import-dips.md" },
+      { "Import polygons" = "guides/import-polygons.md" },
+      { "Export dips and polygons" = "guides/export-dips-and-polygons.md" },
+    ] },
+    { "Stereonets and profiles" = [
+      { "Display a stereonet" = "guides/display-a-stereonet.md" },
+      { "Add points, planes, and means" = "guides/add-stereonet-data.md" },
+      { "Create a density map" = "guides/create-a-density-map.md" },
+      { "Export a stereonet" = "guides/export-a-stereonet.md" },
+      { "Create terrain profiles" = "guides/create-profiles.md" },
+    ] },
+  ] },
+  { "Tutorials" = [
+    "tutorials/index.md",
+    { "Analyze the orientations of a rock slope" = "tutorials/analyze-a-rock-slope.md" },
+    { "Compare field measurements with a DTM" = "tutorials/compare-field-measurements.md" },
+  ] },
+  { "Reference" = [
+    "reference/index.md",
+    { "Menus and toolbars" = "reference/menus-and-toolbars.md" },
+    { "Data Manager" = "reference/data-manager.md" },
+    { "Project settings" = "reference/project-settings.md" },
+    { "Preferences" = "reference/preferences.md" },
+    { "Supported formats" = "reference/supported-formats.md" },
+    { "Keyboard shortcuts" = "reference/keyboard-shortcuts.md" },
+  ] },
+  { "Help" = [
+    "help/index.md",
+    { "Troubleshooting" = "help/troubleshooting.md" },
+    { "Frequently asked questions" = "help/faq.md" },
+    { "Glossary" = "help/glossary.md" },
+    { "Release notes" = "help/release-notes.md" },
+  ] },
+]
+
+[project.theme]
+variant = "modern"
+language = "en"
+logo = "assets/images/logo.svg"
+favicon = "assets/images/favicon.svg"
+# No font from Google Fonts: the system fonts are set in extra.css.
+font = false
+# "navigation.instant" is not enabled because it needs "site_url".
+features = [
+  "content.code.copy",
+  "content.tabs.link",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+# Colors: follow the system, or force the light or dark palette.
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+def_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true

@@ -1,0 +1,22 @@
+# Build output and Zensical cache
+/site/
+.cache/
+
+# Python environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local drafts, never published
+/drafts/
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local settings
+.env
+.env.*
