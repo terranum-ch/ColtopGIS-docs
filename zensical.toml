@@ -65,11 +65,6 @@ nav = [
       { "Create terrain profiles" = "guides/create-profiles.md" },
     ] },
   ] },
-  { "Tutorials" = [
-    "tutorials/index.md",
-    { "Analyze the orientations of a rock slope" = "tutorials/analyze-a-rock-slope.md" },
-    { "Compare field measurements with a DTM" = "tutorials/compare-field-measurements.md" },
-  ] },
   { "Reference" = [
     "reference/index.md",
     { "Menus and toolbars" = "reference/menus-and-toolbars.md" },
@@ -78,13 +73,6 @@ nav = [
     { "Preferences" = "reference/preferences.md" },
     { "Supported formats" = "reference/supported-formats.md" },
     { "Keyboard shortcuts" = "reference/keyboard-shortcuts.md" },
-  ] },
-  { "Help" = [
-    "help/index.md",
-    { "Troubleshooting" = "help/troubleshooting.md" },
-    { "Frequently asked questions" = "help/faq.md" },
-    { "Glossary" = "help/glossary.md" },
-    { "Release notes" = "help/release-notes.md" },
   ] },
 ]
 

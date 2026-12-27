@@ -21,8 +21,3 @@ This section takes you from installation to a first result. If you are new to Co
 | Import measurements taken in the field | [Import dips](../guides/import-dips.md) |
 | Open a project that somebody sent you | [Create, open, and save projects](../guides/manage-projects.md) |
 | Find a menu command | [Menus and toolbars](../reference/menus-and-toolbars.md) |
-
-## Related topics
-
-- [Tutorials](../tutorials/index.md)
-- [Glossary](../help/glossary.md)

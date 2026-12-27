@@ -32,14 +32,6 @@ ColtopGIS is a desktop geographic information system (GIS) for analyzing the sha
 
     [Browse the guides](guides/index.md)
 
--   :lucide-graduation-cap:{ .lg .middle } **Tutorials**
-
-    ---
-
-    Work through a complete analysis, from the terrain model to the final figures.
-
-    [Follow a tutorial](tutorials/index.md)
-
 -   :lucide-compass:{ .lg .middle } **Concepts**
 
     ---
@@ -55,14 +47,6 @@ ColtopGIS is a desktop geographic information system (GIS) for analyzing the sha
     Look up a menu, a setting, a file format, or a keyboard shortcut.
 
     [Open the reference](reference/index.md)
-
--   :lucide-life-buoy:{ .lg .middle } **Help**
-
-    ---
-
-    Solve a problem, read the frequently asked questions, or look up a term.
-
-    [Get help](help/index.md)
 
 </div>
 

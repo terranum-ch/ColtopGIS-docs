@@ -4,7 +4,7 @@ description: Short procedures for each task in ColtopGIS.
 
 # How-to guides
 
-Each guide explains how to complete one task. If you want to see how the tasks fit together, follow a [tutorial](../tutorials/index.md) first.
+Each guide explains how to complete one task. If you want to see how the tasks fit together, follow the [Quick start tutorial](../getting-started/quick-start.md) first.
 
 ## Projects and layers
 

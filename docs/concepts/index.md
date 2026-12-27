@@ -13,5 +13,4 @@ These pages explain the ideas behind ColtopGIS. You don't need them to follow a 
 
 ## Related topics
 
-- [Glossary](../help/glossary.md)
 - [Quick start tutorial](../getting-started/quick-start.md)

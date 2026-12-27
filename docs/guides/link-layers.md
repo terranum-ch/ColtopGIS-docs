@@ -48,7 +48,7 @@ The table shows the path and file name of each layer.
 ## Notes and limitations
 
 - All the layers must use the same coordinate system.
-- If you move a file after you link it, the project can't find it. See [Troubleshooting](../help/troubleshooting.md#a-layer-is-missing-when-i-open-a-project).
+- If you move a file after you link it, the project can't find it. Return the file to its previous location, or link it again.
 
 ## Related topics
 

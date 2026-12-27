@@ -67,4 +67,3 @@ The **Help > Check for updates** command doesn't look for new versions in Coltop
 
 - [Quick start tutorial](quick-start.md)
 - [User interface overview](user-interface.md)
-- [Troubleshooting](../help/troubleshooting.md)

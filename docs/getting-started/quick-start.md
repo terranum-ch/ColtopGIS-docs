@@ -93,4 +93,3 @@ You now have:
 
 - [Organize your dips into families](../guides/organize-families.md) to separate the clusters.
 - [Adjust the colors](../guides/adjust-the-colors.md) to highlight one range of slopes.
-- Follow the complete tutorial: [Analyze the orientations of a rock slope](../tutorials/analyze-a-rock-slope.md).

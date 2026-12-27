@@ -76,4 +76,3 @@ If you computed the values from a raster, ColtopGIS ignores the points outside i
 
 - [Organize data into families](organize-families.md)
 - [Display a stereonet](display-a-stereonet.md)
-- [Compare field measurements with a DTM](../tutorials/compare-field-measurements.md)

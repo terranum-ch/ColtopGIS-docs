@@ -33,9 +33,7 @@ Open <http://localhost:8000>. The page reloads when you save a file.
 │   ├── getting-started/                  First steps and quick start tutorial
 │   ├── concepts/                         Explanations
 │   ├── guides/                           One procedure per task
-│   ├── tutorials/                        Complete analyses
 │   ├── reference/                        Menus, options, formats, shortcuts
-│   ├── help/                             Troubleshooting, FAQ, glossary, release notes
 │   └── assets/
 │       ├── images/                       Logo, favicon, illustrations
 │       ├── screenshots/                  Screenshots of the application
@@ -98,9 +96,9 @@ See the [uv documentation](https://docs.astral.sh/uv/getting-started/installatio
 The navigation is the `nav` list in `zensical.toml`. Paths are relative to `docs/`. An `index.md` without a title becomes the landing page of its section:
 
 ```toml
-{ "Help" = [
-  "help/index.md",
-  { "Glossary" = "help/glossary.md" },
+{ "Reference" = [
+  "reference/index.md",
+  { "Preferences" = "reference/preferences.md" },
 ] },
 ```
 

@@ -14,7 +14,6 @@ These rules keep the documentation consistent. For installation and commands, se
 | Type | Folder | Question that it answers |
 | --- | --- | --- |
 | Getting started | `getting-started/` | How do I begin? |
-| Tutorial | `tutorials/` | How do I complete an analysis from start to finish? |
 | How-to guide | `guides/` | How do I do this task? |
 | Concept | `concepts/` | What does this mean? |
 | Reference | `reference/` | What does this option do? |
@@ -25,7 +24,7 @@ These rules keep the documentation consistent. For installation and commands, se
 - Address the reader as "you", in the present tense and the active voice.
 - Begin each step of a procedure with a verb.
 - Put the condition or the place before the action: "In the Data Manager, select **Dip**."
-- Explain a technical term the first time, or link to the [glossary](docs/help/glossary.md).
+- Explain a technical term the first time, or link to the page that explains it.
 - Don't use marketing language, jokes, or decorative emojis.
 
 ### Headings
@@ -101,8 +100,7 @@ Never link to an image that doesn't exist.
 2. Try the feature. Write down the names, default values, limits, and messages.
 3. Add or update the guide.
 4. Update the reference pages: menus, shortcuts, formats, and options.
-5. Add new terms to the glossary, and the change to the release notes.
-6. Update `nav` in `zensical.toml` and the `index.md` of the section.
+5. Update `nav` in `zensical.toml` and the `index.md` of the section.
 
 ## Update existing pages
 

@@ -16,4 +16,3 @@ Use these pages to look up a precise piece of information.
 ## Related topics
 
 - [How-to guides](../guides/index.md)
-- [Glossary](../help/glossary.md)

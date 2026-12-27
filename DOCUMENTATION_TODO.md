@@ -10,13 +10,10 @@ Follow each page in the application, on each operating system if possible.
 | --- | --- | --- |
 | High | `getting-started/installation.md` | Every installation step |
 | High | `getting-started/quick-start.md` | The complete tutorial, with a real terrain model |
-| High | `tutorials/analyze-a-rock-slope.md` | The complete tutorial |
-| High | `tutorials/compare-field-measurements.md` | The complete tutorial, including the example CSV file |
 | Medium | `concepts/coltop-color-scheme.md` | The table of hues with the default settings |
 | Medium | `guides/style-layers.md` | The context menus and dialogs |
 | Medium | `guides/create-profiles.md` | Drawing the line, and the exported file |
 | Medium | `reference/keyboard-shortcuts.md` | Each shortcut on Windows, macOS, and Linux |
-| Low | `help/faq.md` | The answers, with the people who support users |
 
 ## Information that requires confirmation
 
@@ -30,8 +27,6 @@ Each item has a `TODO: Verify` comment in the page. List them with `grep -rn "TO
 - [ ] Linux package and installation (`getting-started/installation.md`)
 - [ ] Minimum system versions and processor architectures (`getting-started/system-requirements.md`)
 - [ ] Memory and screen resolution (`getting-started/system-requirements.md`)
-- [ ] Support contact (`help/index.md`)
-- [ ] Release date and list of changes (`help/release-notes.md`)
 - [ ] Web pages opened by **User Manual** and **Website** (`reference/menus-and-toolbars.md`)
 
 ### Behavior of the application
@@ -47,7 +42,6 @@ Each item has a `TODO: Verify` comment in the page. List them with `grep -rn "TO
 - [ ] Definition and range of the unimodal score (`concepts/stereonets.md`)
 - [ ] Effect of the **Units** preference (`reference/preferences.md`)
 - [ ] XML file for Web Map Services (`reference/supported-formats.md`)
-- [ ] Storage of overviews (`help/faq.md`)
 
 ## Missing screenshots
 
@@ -81,8 +75,6 @@ Save the files in `docs/assets/screenshots/`, then replace the comment in the pa
 - [ ] `dips-symbology.png`: `guides/style-layers.md`
 - [ ] `main-toolbar.png`: `reference/menus-and-toolbars.md`
 - [ ] `preferences-general.png`: `reference/preferences.md`
-- [ ] `tutorial-rock-slope-stereonet.png`: `tutorials/analyze-a-rock-slope.md`
-- [ ] `tutorial-field-comparison.png`: `tutorials/compare-field-measurements.md`
 
 ## Features that need more explanation
 
