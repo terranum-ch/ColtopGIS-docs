@@ -12,6 +12,8 @@ ColtopGIS is a desktop geographic information system (GIS) for analyzing the sha
 [Start the tutorial](getting-started/quick-start.md){ .md-button .md-button--primary }
 [Discover the application](getting-started/application-overview.md){ .md-button }
 
+![](../assets/screenshots/all-windows.png){ width=100% }
+
 ## Find your way
 
 <div class="grid cards" markdown>

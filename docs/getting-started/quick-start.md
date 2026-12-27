@@ -36,7 +36,7 @@ The title bar shows the name of the project. The project file has the extension 
 
 ColtopGIS computes the raster and adds `terrain-coltop.c2d` to the map.
 
-![](../assets/screenshots/build-raster-dialog.png){ width=100% }
+![](../assets/screenshots/build-raster-dialog.png){ width=70% }
 
 ## Step 3: Read the map
 
