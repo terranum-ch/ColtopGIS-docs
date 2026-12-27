@@ -115,6 +115,10 @@ scheme = "slate"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to system preference"
 
+# Compress PNG and JPEG images during the build. The files in docs/ don't change.
+# PNG images need pngquant on the PATH. "zensical serve" doesn't compress images.
+[project.plugins.optimize]
+
 [project.markdown_extensions]
 admonition = {}
 attr_list = {}

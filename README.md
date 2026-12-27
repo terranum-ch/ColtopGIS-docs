@@ -53,6 +53,7 @@ Open <http://localhost:8000>. The page reloads when you save a file.
 - Git
 - [uv](https://docs.astral.sh/uv/)
 - Python 3.12 or later. uv installs it if needed.
+- [pngquant](https://pngquant.org/), to compress PNG images. The build fails without it. On macOS, run `brew install pngquant`. On Debian and Ubuntu, run `sudo apt install pngquant`.
 
 ### Install uv
 

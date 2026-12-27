@@ -36,6 +36,10 @@ jobs:
           python-version: "3.14"
           enable-cache: true
 
+      - name: Install pngquant
+        # Required by the optimize plugin to compress PNG images.
+        run: sudo apt-get update && sudo apt-get install --yes pngquant
+
       - name: Install the dependencies from uv.lock
         run: uv sync --locked
 
