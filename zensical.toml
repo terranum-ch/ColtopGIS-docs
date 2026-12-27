@@ -8,7 +8,7 @@ site_description = "User documentation for ColtopGIS, a desktop GIS for analyzin
 # "site_url" is not set because the address of the site is not known yet. All links
 # are relative, so the site works at the root of a domain and in a subdirectory.
 # Set it after the first deployment to add canonical links and a sitemap:
-# site_url = "https://<username>.github.io/<repository-name>/"
+site_url = "https://terranum-ch.github.io/ColtopGIS-docs/"
 
 docs_dir = "docs"
 site_dir = "site"
