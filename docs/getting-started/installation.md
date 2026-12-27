@@ -46,10 +46,7 @@ This page explains how to install ColtopGIS and check that it works.
     - On macOS, open the **ColtopGIS** menu and select **About**.
 3. Read the version number.
 
-<!-- TODO SCREENSHOT:
-Main window just after startup, with an empty project.
-Expected filename: assets/screenshots/main-window-empty.png
--->
+![](../assets/screenshots/main-window-empty.png)
 
 ## Update the application
 
@@ -61,7 +58,7 @@ Expected filename: assets/screenshots/main-window-empty.png
 
     ColtopGIS can change the structure of an older project when you open it. An earlier version of the application might not be able to read the upgraded project. Keep a copy if you still need the earlier version.
 
-The **Help > Check for updates** command doesn't look for new versions in ColtopGIS 1.2. Ask your ColtopGIS provider about new versions.
+Ask your ColtopGIS provider about new versions.
 
 ## Related topics
 

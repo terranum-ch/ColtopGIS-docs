@@ -49,11 +49,11 @@ Save the files in `docs/assets/screenshots/`, then replace the comment in the pa
 
 ### Priority 1: first contact with the application
 
-- [ ] `main-window-annotated.png`: `getting-started/user-interface.md`
-- [ ] `coltop-raster-map.png`: `getting-started/quick-start.md`
-- [ ] `build-raster-dialog.png`: `getting-started/quick-start.md`, `guides/build-a-coltop-raster.md`
-- [ ] `stereonet-first-cluster.png`: `getting-started/quick-start.md`
-- [ ] `main-window-empty.png`: `getting-started/installation.md`
+- [x] `main-window-annotated.png`: `getting-started/user-interface.md`
+- [x] `coltop-raster-map.png`: `getting-started/quick-start.md`
+- [x] `build-raster-dialog.png`: `getting-started/quick-start.md`, `guides/build-a-coltop-raster.md`
+- [x] `stereonet-first-cluster.png`: `getting-started/quick-start.md`
+- [x] `main-window-empty.png`: `getting-started/installation.md`
 
 ### Priority 2: main features
 

@@ -69,7 +69,3 @@ flowchart LR
 3. [Measure dips](guides/measure-dips.md) or [draw polygons](guides/draw-polygons.md) on the map.
 4. [Organize the results into families](guides/organize-families.md).
 5. [Display the families on a stereonet](guides/display-a-stereonet.md), then export your results.
-
-## About this documentation
-
-This documentation describes ColtopGIS 1.2. The application is available in English, and menu and button names appear here exactly as they do on the screen.

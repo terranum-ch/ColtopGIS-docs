@@ -29,17 +29,14 @@ The title bar shows the name of the project. The project file has the extension 
 
 1. Select **Structural Analysis > Coltop > Build Raster...**.
 2. In **DTM File**, select `terrain.tif`.
-3. In **Coltop File**, choose a folder and enter the name `terrain-orientation`.
+3. In **Coltop File**, choose a folder and enter the name `terrain-coltop`.
 4. Leave the algorithm set to **Sharp (Zevenbergen)**.
 5. Leave **Add file to display** selected.
 6. Click **Build**.
 
-ColtopGIS computes the raster and adds `terrain-orientation.c2d` to the map.
+ColtopGIS computes the raster and adds `terrain-coltop.c2d` to the map.
 
-<!-- TODO SCREENSHOT:
-Build Raster dialog with the DTM and Coltop files selected.
-Expected filename: assets/screenshots/build-raster-dialog.png
--->
+![](../assets/screenshots/build-raster-dialog.png){ width=100% }
 
 ## Step 3: Read the map
 
@@ -53,10 +50,7 @@ Expected filename: assets/screenshots/build-raster-dialog.png
 
 [The Coltop color scheme](../concepts/coltop-color-scheme.md) explains how to read the colors.
 
-<!-- TODO SCREENSHOT:
-Main window with a Coltop raster of a rock slope, using the default colors.
-Expected filename: assets/screenshots/coltop-raster-map.png
--->
+![](../assets/screenshots/coltop-raster-map.png)
 
 ## Step 4: Measure dips
 
@@ -73,10 +67,7 @@ Each click adds a dip symbol to the map. ColtopGIS records the dip, dip directio
 
 Because you clicked an area of uniform color, the poles form a cluster. If you measure dips on another color, you get a second cluster.
 
-<!-- TODO SCREENSHOT:
-Stereonet window showing one cluster of poles on the color background.
-Expected filename: assets/screenshots/stereonet-first-cluster.png
--->
+![](../assets/screenshots/stereonet-first-cluster.png)
 
 ## Step 6: Save your work
 
@@ -87,7 +78,7 @@ Select **Project > Save**.
 You now have:
 
 - a project, `my-first-project.c2p`, that contains your dips
-- a Coltop raster, `terrain-orientation.c2d`, that you can reuse in other projects
+- a Coltop raster, `terrain-coltop.c2d`, that you can reuse in other projects
 
 ## Next steps
 

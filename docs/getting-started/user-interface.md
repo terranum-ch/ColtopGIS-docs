@@ -8,10 +8,7 @@ ColtopGIS has one main window, which shows the map, and several smaller windows 
 
 ## Main window
 
-<!-- TODO SCREENSHOT:
-Main window with a project open. Number the menu bar, toolbar, table of contents, map, and status bar.
-Expected filename: assets/screenshots/main-window-annotated.png
--->
+![](../assets/screenshots/main-window-annotated.png){ width=100% }
 
 | Area | Purpose |
 | --- | --- |
