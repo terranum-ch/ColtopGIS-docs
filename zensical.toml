@@ -78,7 +78,7 @@ nav = [
 [project.theme]
 variant = "modern"
 language = "en"
-logo = "assets/images/coltopgis_logo.svg"
+logo = "assets/images/coltopgis_logo_bw.svg"
 favicon = "assets/images/coltopgis_logo_bw.svg"
 # No font from Google Fonts: the system fonts are set in extra.css.
 font = false
