@@ -8,7 +8,6 @@ This page explains how to install ColtopGIS and check that it works.
 
 ## Before you begin
 
-- Read the [system requirements](system-requirements.md).
 - Get the package for your operating system from your ColtopGIS provider.
 
 <!-- TODO: Verify the official download page and the type of package distributed for each operating system. -->

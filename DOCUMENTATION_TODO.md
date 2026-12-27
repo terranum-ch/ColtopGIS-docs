@@ -25,8 +25,6 @@ Each item has a `TODO: Verify` comment in the page. List them with `grep -rn "TO
 - [ ] Windows installation steps (`getting-started/installation.md`)
 - [ ] macOS package, signature, and notarization (`getting-started/installation.md`)
 - [ ] Linux package and installation (`getting-started/installation.md`)
-- [ ] Minimum system versions and processor architectures (`getting-started/system-requirements.md`)
-- [ ] Memory and screen resolution (`getting-started/system-requirements.md`)
 - [ ] Web pages opened by **User Manual** and **Website** (`reference/menus-and-toolbars.md`)
 
 ### Behavior of the application

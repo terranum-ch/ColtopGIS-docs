@@ -23,7 +23,6 @@ nav = [
   { "Getting started" = [
     "getting-started/index.md",
     { "Application overview" = "getting-started/application-overview.md" },
-    { "System requirements" = "getting-started/system-requirements.md" },
     { "Installation" = "getting-started/installation.md" },
     { "Quick start tutorial" = "getting-started/quick-start.md" },
     { "User interface overview" = "getting-started/user-interface.md" },

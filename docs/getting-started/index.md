@@ -7,10 +7,9 @@ description: Where to begin with ColtopGIS, from installation to a first analysi
 This section takes you from installation to a first result. If you are new to ColtopGIS, read the pages in order.
 
 1. [Application overview](application-overview.md): what ColtopGIS does and what it is used for.
-2. [System requirements](system-requirements.md): what you need before you install it.
-3. [Installation](installation.md): how to install and start the application.
-4. [Quick start tutorial](quick-start.md): your first orientation map in a few steps.
-5. [User interface overview](user-interface.md): the windows, menus, and tools.
+2. [Installation](installation.md): how to install and start the application.
+3. [Quick start tutorial](quick-start.md): your first orientation map in a few steps.
+4. [User interface overview](user-interface.md): the windows, menus, and tools.
 
 ## Choose your starting point
 
