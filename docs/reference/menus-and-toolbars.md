@@ -89,24 +89,22 @@ On macOS, press ++cmd++ instead of ++ctrl++.
 
 ## Toolbar
 
-![Toolbar of the main window, with a number on each button](../assets/screenshots/main-toolbar.png)
-
 
 The toolbar of the main window contains these buttons:
 
-| Button | Same as |
-| --- | --- |
-| Select | **Selection > Select tool** |
-| Zoom to fit | **View > Zoom to Fit** |
-| Zoom | **View > Zoom tool** |
-| Pan | **View > Pan tool** |
-| Data Manager | **Display > Data Manager...** |
-| Dip tool | **Structural Analysis > Coltop > Dip tool** |
-| Polygon tool | **Structural Analysis > Coltop > Polygon tool** |
-| Inspector | **Display > Inspector** |
-| Stereonet | **Display > Stereonet** |
-| Settings | **Project > Settings...** |
-| View profile | **Structural Analysis > Profile > View...** |
+| Button | Icon | Same as |
+| --- | --- | --- |
+| Select | ![Select button](../assets/images/toolbar/select.svg){ .toolbar-icon } | **Selection > Select tool** |
+| Zoom to fit | ![Zoom to fit button](../assets/images/toolbar/zoom-to-fit.svg){ .toolbar-icon } | **View > Zoom to Fit** |
+| Zoom | ![Zoom button](../assets/images/toolbar/zoom.svg){ .toolbar-icon } | **View > Zoom tool** |
+| Pan | ![Pan button](../assets/images/toolbar/pan.svg){ .toolbar-icon } | **View > Pan tool** |
+| Data Manager | ![Data Manager button](../assets/images/toolbar/data-manager.svg){ .toolbar-icon } | **Display > Data Manager...** |
+| Dip tool | ![Dip tool button](../assets/images/toolbar/dip-tool.svg){ .toolbar-icon } | **Structural Analysis > Coltop > Dip tool** |
+| Polygon tool | ![Polygon tool button](../assets/images/toolbar/polygon-tool.svg){ .toolbar-icon } | **Structural Analysis > Coltop > Polygon tool** |
+| Inspector | ![Inspector button](../assets/images/toolbar/inspector.svg){ .toolbar-icon } | **Display > Inspector** |
+| Stereonet | ![Stereonet button](../assets/images/toolbar/stereonet.svg){ .toolbar-icon } | **Display > Stereonet** |
+| Settings | ![Settings button](../assets/images/toolbar/settings.svg){ .toolbar-icon } | **Project > Settings...** |
+| View profile | ![View profile button](../assets/images/toolbar/view-profile.svg){ .toolbar-icon } | **Structural Analysis > Profile > View...** |
 
 
 

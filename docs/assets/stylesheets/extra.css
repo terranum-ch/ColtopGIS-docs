@@ -45,3 +45,15 @@
   border-radius: 50%;
   vertical-align: text-bottom;
 }
+
+/* Toolbar icons: dark gray in the files, white in the dark palette, as in the application. */
+.md-typeset .toolbar-icon {
+  width: 24px;
+  height: 24px;
+  max-width: none;
+  vertical-align: middle;
+}
+
+[data-md-color-scheme="slate"] .toolbar-icon {
+  filter: brightness(0) invert(1);
+}
