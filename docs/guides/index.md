@@ -36,3 +36,8 @@ Each guide explains how to complete one task. If you want to see how the tasks f
 - [Create a density map](create-a-density-map.md)
 - [Export a stereonet](export-a-stereonet.md)
 - [Create terrain profiles](create-profiles.md)
+
+## DEM
+
+- [Merge terrain models](merge-terrain-models.md)
+- Example: [Swiss terrain models](swiss-terrain-models.md)

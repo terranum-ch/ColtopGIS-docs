@@ -63,6 +63,10 @@ nav = [
       { "Export a stereonet" = "guides/export-a-stereonet.md" },
       { "Create terrain profiles" = "guides/create-profiles.md" },
     ] },
+    { "DEM" = [
+      { "Merge terrain models" = "guides/merge-terrain-models.md" },
+      { "Swiss terrain models" = "guides/swiss-terrain-models.md" },
+    ] },
   ] },
   { "Reference" = [
     "reference/index.md",
