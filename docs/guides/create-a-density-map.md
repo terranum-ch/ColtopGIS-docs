@@ -26,10 +26,7 @@ When a stereonet contains thousands of points, they hide one another. A density 
 | **Colour** | Main color of the map. Cells with more poles have a stronger color. |
 | **Quality** | Number of cells across the diagram. **Coarse** gives large cells, and **Smooth** gives small ones. |
 
-<!-- TODO SCREENSHOT:
-Stereonet with a density map computed on all the families.
-Expected filename: assets/screenshots/stereonet-density.png
--->
+![Stereonet with a density map computed on all the families](../assets/screenshots/stereonet-density.png)
 
 ### Choose the quality
 

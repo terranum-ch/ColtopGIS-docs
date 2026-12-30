@@ -15,10 +15,7 @@ Save the stereonet as an image for a report, a poster, or a web page.
 5. For a bitmap, select a size.
 6. Choose a folder, enter a name, and save.
 
-<!-- TODO SCREENSHOT:
-Stereonet export wizard on the page that selects the size of the bitmap.
-Expected filename: assets/screenshots/stereonet-export.png
--->
+![Stereonet export wizard on the page that selects the size of the bitmap](../assets/screenshots/stereonet-export.png)
 
 ## Choose a format
 

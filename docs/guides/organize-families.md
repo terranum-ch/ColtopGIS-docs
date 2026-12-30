@@ -11,10 +11,7 @@ A family groups dips and polygons that belong together, such as the measurements
 1. Select **Display > Data Manager...** or press ++ctrl+d++.
 2. Select **Families**.
 
-<!-- TODO SCREENSHOT:
-Data Manager with the list of families.
-Expected filename: assets/screenshots/data-manager-families.png
--->
+![Data Manager with the list of families](../assets/screenshots/data-manager-families.png)
 
 ## Create a family
 

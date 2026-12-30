@@ -41,3 +41,4 @@ Each guide explains how to complete one task. If you want to see how the tasks f
 
 - [Merge terrain models](merge-terrain-models.md)
 - Example: [Swiss terrain models](swiss-terrain-models.md)
+- [Create a Hillshade](create-a-hillshade.md)

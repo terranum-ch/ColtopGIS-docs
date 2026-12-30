@@ -24,6 +24,8 @@ All the files must:
 
 The result is a compressed GeoTIFF (`.tif`).
 
+![Merge terrain models](../assets/screenshots/merge_mnt.png)
+
 ## Notes and limitations
 
 - Pasting from the clipboard is the only way to add files.

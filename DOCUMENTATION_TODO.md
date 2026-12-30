@@ -65,14 +65,14 @@ Save the files in `docs/assets/screenshots/`, then replace the comment in the pa
 
 ### Priority 3: details
 
-- [ ] `data-manager-families.png`: `guides/organize-families.md`
-- [ ] `data-manager-polygons.png`: `guides/draw-polygons.md`
-- [ ] `stereonet-means.png`: `guides/add-stereonet-data.md`
-- [ ] `stereonet-density.png`: `guides/create-a-density-map.md`
-- [ ] `stereonet-export.png`: `guides/export-a-stereonet.md`
-- [ ] `dips-symbology.png`: `guides/style-layers.md`
+- [x] `data-manager-families.png`: `guides/organize-families.md`
+- [x] `data-manager-polygons.png`: `guides/draw-polygons.md`
+- [x] `stereonet-means.png`: `guides/add-stereonet-data.md`
+- [x] `stereonet-density.png`: `guides/create-a-density-map.md`
+- [x] `stereonet-export.png`: `guides/export-a-stereonet.md`
+- [x] `dips-symbology.png`: `guides/style-layers.md`
 - [ ] `main-toolbar.png`: `reference/menus-and-toolbars.md`
-- [ ] `preferences-general.png`: `reference/preferences.md`
+- [x] `preferences-general.png`: `reference/preferences.md`
 
 ## Features that need more explanation
 

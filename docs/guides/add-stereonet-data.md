@@ -33,10 +33,7 @@ For example, add the orientation of a road cut as a plane to compare it with the
 3. Enter a name, and choose the display and the color.
 4. Finish the wizard.
 
-<!-- TODO SCREENSHOT:
-Stereonet with two families and the mean of each family.
-Expected filename: assets/screenshots/stereonet-means.png
--->
+![Stereonet with two families and the mean of each family](../assets/screenshots/stereonet-means.png)
 
 ### Read the statistics
 

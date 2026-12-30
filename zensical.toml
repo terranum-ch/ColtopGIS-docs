@@ -66,6 +66,7 @@ nav = [
     { "DEM" = [
       { "Merge terrain models" = "guides/merge-terrain-models.md" },
       { "Swiss terrain models" = "guides/swiss-terrain-models.md" },
+      { "Create a Hillshade" = "guides/create-a-hillshade.md" },
     ] },
   ] },
   { "Reference" = [

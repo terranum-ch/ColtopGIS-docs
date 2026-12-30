@@ -48,10 +48,7 @@ Right-click the layer, then select one of these commands:
 | **Symbol size** | Size of the symbols, from 1 to 1000 |
 | **Display outline** | Adds an outline to the symbols, which makes them easier to see on a colored map |
 
-<!-- TODO SCREENSHOT:
-Dips symbology dialog, next to a map with dips colored by family.
-Expected filename: assets/screenshots/dips-symbology.png
--->
+![Dips symbology dialog, next to a map with dips colored by family](../assets/screenshots/dips-symbology.png)
 
 ### Label the dips
 

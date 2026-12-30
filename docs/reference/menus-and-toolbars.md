@@ -89,6 +89,9 @@ On macOS, press ++cmd++ instead of ++ctrl++.
 
 ## Toolbar
 
+![Toolbar of the main window, with a number on each button](../assets/screenshots/main-toolbar.png)
+
+
 The toolbar of the main window contains these buttons:
 
 | Button | Same as |
@@ -105,10 +108,7 @@ The toolbar of the main window contains these buttons:
 | Settings | **Project > Settings...** |
 | View profile | **Structural Analysis > Profile > View...** |
 
-<!-- TODO SCREENSHOT:
-Toolbar of the main window, with a number on each button.
-Expected filename: assets/screenshots/main-toolbar.png
--->
+
 
 ## Related topics
 

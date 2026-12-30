@@ -46,10 +46,7 @@ ColtopGIS creates one dip for each cell of the active Coltop raster inside the p
 
 A progress window lets you stop the operation. At the end, a message shows the number of polygons processed and dips added.
 
-<!-- TODO SCREENSHOT:
-Data Manager with the polygon table and the Polygons menu open.
-Expected filename: assets/screenshots/data-manager-polygons.png
--->
+![Data Manager with the polygon table and the Polygons menu open](../assets/screenshots/data-manager-polygons.png)
 
 !!! warning "Check the size of the polygon first"
 
