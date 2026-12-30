@@ -12,10 +12,7 @@ Select **Project > Settings...**, or click **Settings** on the toolbar.
 
 To compare several values, click **Apply** to see the effect without closing the dialog. Click **OK** to finish.
 
-<!-- TODO SCREENSHOT:
-Settings dialog with the hemisphere, color wheel rotation, and color stretch options.
-Expected filename: assets/screenshots/project-settings.png
--->
+![Project Settings](../assets/screenshots/project-settings.png)
 
 ## Highlight a range of dips
 

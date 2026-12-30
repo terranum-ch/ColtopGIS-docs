@@ -12,10 +12,7 @@ Select **Display > Stereonet**, or click **Stereonet** on the toolbar.
 
 The stereonet opens in its own window. It shows the color background, a circle with a mark every 10°, and the poles of the dips in each family.
 
-<!-- TODO SCREENSHOT:
-Stereonet window with several families and the color background.
-Expected filename: assets/screenshots/stereonet-window.png
--->
+![Stereonet Window](../assets/screenshots/stereonet-window.png)
 
 ## Read the values
 

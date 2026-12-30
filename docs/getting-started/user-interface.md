@@ -73,10 +73,7 @@ The Inspector is a small window that stays available while you work on the map. 
 
 Click **Change...** next to a value to replace it. The first Coltop raster that you link becomes active automatically.
 
-<!-- TODO SCREENSHOT:
-Inspector window with an active family and an active Coltop raster.
-Expected filename: assets/screenshots/inspector.png
--->
+![Inspector](../assets/screenshots/inspector.png)
 
 ## Related topics
 

@@ -56,10 +56,7 @@ If you import the measurements, select the columns for **Dip** and **Dip-directi
 
 Click **Finish** to start the import.
 
-<!-- TODO SCREENSHOT:
-Import wizard on the page that selects the dip and dip direction columns.
-Expected filename: assets/screenshots/import-dips-columns.png
--->
+![Import Dips Columns](../assets/screenshots/import-dips-columns.png)
 
 ## Expected results
 

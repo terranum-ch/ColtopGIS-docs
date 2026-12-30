@@ -12,10 +12,7 @@ Select **Display > Data Manager...** or press ++ctrl+d++.
 
 The left side lists the types of data. Select one to display its table. The menus and the toolbar change with the table.
 
-<!-- TODO SCREENSHOT:
-Data Manager with the table of dips.
-Expected filename: assets/screenshots/data-manager-dips.png
--->
+![Data Manager dips](../assets/screenshots/data-manager-dips.png)
 
 ## Content
 

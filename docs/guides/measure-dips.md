@@ -27,10 +27,7 @@ If one of these conditions isn't met, the dip tool isn't available.
 
 A symbol appears at each point. If the stereonet window is open, it also shows the new dips.
 
-<!-- TODO SCREENSHOT:
-Map with several dips measured on a Coltop raster, in two families.
-Expected filename: assets/screenshots/measured-dips.png
--->
+![Measured dips](../assets/screenshots/measured-dips.png)
 
 ## See the values
 

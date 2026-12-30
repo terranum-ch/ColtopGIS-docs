@@ -32,10 +32,7 @@ You can also use a line from a shapefile that you linked. Select its layer in th
 
 The profile window shows one colored line for each raster, with a legend. Use the **Actions** menu to zoom and move around the graph.
 
-<!-- TODO SCREENSHOT:
-Profile window with two rasters and the legend.
-Expected filename: assets/screenshots/profile-window.png
--->
+![Profile Window](../assets/screenshots/profile-window.png)
 
 ## Step 3: Export the profile
 

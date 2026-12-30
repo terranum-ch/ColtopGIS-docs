@@ -55,13 +55,13 @@ Save the files in `docs/assets/screenshots/`, then replace the comment in the pa
 
 ### Priority 2: main features
 
-- [ ] `measured-dips.png`: `guides/measure-dips.md`
-- [ ] `stereonet-window.png`: `guides/display-a-stereonet.md`
-- [ ] `project-settings.png`: `guides/adjust-the-colors.md`
-- [ ] `data-manager-dips.png`: `reference/data-manager.md`
-- [ ] `inspector.png`: `getting-started/user-interface.md`
-- [ ] `profile-window.png`: `guides/create-profiles.md`
-- [ ] `import-dips-columns.png`: `guides/import-dips.md`
+- [x] `measured-dips.png`: `guides/measure-dips.md`
+- [x] `stereonet-window.png`: `guides/display-a-stereonet.md`
+- [x] `project-settings.png`: `guides/adjust-the-colors.md`
+- [x] `data-manager-dips.png`: `reference/data-manager.md`
+- [x] `inspector.png`: `getting-started/user-interface.md`
+- [x] `profile-window.png`: `guides/create-profiles.md`
+- [x] `import-dips-columns.png`: `guides/import-dips.md`
 
 ### Priority 3: details
 
