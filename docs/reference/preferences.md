@@ -27,7 +27,9 @@ To open the preferences:
 
 ## Updates
 
-The options of the **Updates** tab prepare the search for new versions. ColtopGIS 1.2 doesn't search for new versions, so they have no effect.
+ColtopGIS looks for a new version when it starts. If there is one, a message at the top of the main window gives access to the download page and to the changelog. Nothing is installed automatically.
+
+To look for a new version at any time, select **Help > Check for updates**.
 
 | Option | Default | Description |
 | --- | --- | --- |

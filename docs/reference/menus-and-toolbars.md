@@ -85,7 +85,7 @@ On macOS, press ++cmd++ instead of ++ctrl++.
 | **About** | Shows the version. On macOS, this command is in the **ColtopGIS** menu. |
 | **User Manual** | Opens this documentation in your web browser |
 | **Website** | Opens the [Terranum website](https://www.terranum.ch/) in your web browser |
-| **Check for updates** | Has no effect in ColtopGIS 1.2 |
+| **Check for updates** | Looks for a new version of ColtopGIS |
 
 ## Toolbar
 

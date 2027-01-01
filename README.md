@@ -169,7 +169,7 @@ Write in US English, address the reader as "you", and use the exact names of the
 
 ### Publish a new version of ColtopGIS
 
-`docs/version.json` is published at <https://terranum-ch.github.io/ColtopGIS-docs/version.json>. The application can read it to find out whether a new version exists. Update it only when the installers are available:
+`docs/version.json` is published at <https://terranum-ch.github.io/ColtopGIS-docs/version.json>. The application reads it to find out whether a new version exists. Update it only when the installers are available:
 
 1. In `docs/reference/changelog.md`, complete the section of the version and replace "In development" with the date.
 2. In `docs/version.json`, set `version` to the complete number shown in the **About** dialog, and `release_date` to the date, such as `"2027-01-31"`. The date is `null` until the first release.
