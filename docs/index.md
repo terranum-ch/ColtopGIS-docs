@@ -51,23 +51,3 @@ ColtopGIS is a desktop geographic information system (GIS) for analyzing the sha
     [Open the reference](reference/index.md)
 
 </div>
-
-## From terrain model to orientation analysis
-
-Most projects follow the same path:
-
-```mermaid
-flowchart LR
-    A[Terrain model] --> B[Coltop raster]
-    B --> C[Color map]
-    C --> D[Dips and polygons]
-    D --> E[Families]
-    E --> F[Stereonet]
-    F --> G[Figures and data files]
-```
-
-1. [Build a Coltop raster](guides/build-a-coltop-raster.md) from your terrain model.
-2. [Adjust the colors](guides/adjust-the-colors.md) to bring out the orientations you are looking for.
-3. [Measure dips](guides/measure-dips.md) or [draw polygons](guides/draw-polygons.md) on the map.
-4. [Organize the results into families](guides/organize-families.md).
-5. [Display the families on a stereonet](guides/display-a-stereonet.md), then export your results.
