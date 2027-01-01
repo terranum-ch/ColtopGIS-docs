@@ -30,10 +30,9 @@ If the names of the columns contain `x`, `y`, `dip`, `dir`, or `altitude`, the w
 
 ## Import the file
 
-1. Select **Display > Inspector** and check the **Active familly**. All the imported dips go to this family.
-2. Select **Data > Import Points...**.
-3. Select the file, then open it.
-4. Follow the pages of the wizard. The pages depend on your choices.
+1. Select **Data > Import Points...**.
+2. Select the file, then open it.
+3. Follow the pages of the wizard. The pages depend on your choices.
 
 ### Position
 
@@ -54,13 +53,17 @@ The second option requires **Import geometries** and an active Coltop raster.
 
 If you import the measurements, select the columns for **Dip** and **Dip-direction**. To import elevations too, select **Import Altitude** and choose the column.
 
+### Family
+
+In **Add points to**, select the family for the dips. ColtopGIS proposes the active family.
+
 Click **Finish** to start the import.
 
 ![Import Dips Columns](../assets/screenshots/import-dips-columns.png)
 
 ## Expected results
 
-A message shows the number of imported dips. The new dips have the color of the active family.
+A message shows the number of imported dips. The new dips have the color of the selected family.
 
 If you computed the values from a raster, ColtopGIS ignores the points outside it and tells you how many there were.
 

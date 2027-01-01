@@ -10,7 +10,7 @@ A hillshade shows the relief as if the sun lit it from one side. Use it as a bac
 
 ## Create the image
 
-1. Select **Structural Analysis > MNT > Create Hillshade...**.
+1. Select **Data > Create Hillshade...**.
 2. Select the input terrain model.
 3. Set the options.
 4. Choose the output file and confirm. The result is a GeoTIFF.
@@ -22,8 +22,8 @@ A hillshade shows the relief as if the sun lit it from one side. Use it as a bac
 | --- | --- | --- | --- |
 | **Azimuth** | 0 to 360 | 315 | Direction of the light |
 | **Altitude** | 1 to 90 | 45 | Height of the light above the horizon. Not available with **Igor shading**. |
-| **Vertical exageration** | 1 to 10 | 1 | Multiplies the elevations to increase the relief |
-| **Gradiant algorithm** | **Horn** or **ZevenbergenThorne** | **Horn** | **Horn** suits rough terrain, and **ZevenbergenThorne** suits gentle slopes. |
+| **Vertical exaggeration** | 1 to 10 | 1 | Multiplies the elevations to increase the relief |
+| **Gradient algorithm** | **Horn** or **ZevenbergenThorne** | **Horn** | **Horn** suits rough terrain, and **ZevenbergenThorne** suits gentle slopes. |
 | **Combined shading** | On or off | Off | Combines the shading with the slope |
 | **Igor shading** | On or off | Off | Uses a lighter shading that keeps the colors of the layers above it visible |
 

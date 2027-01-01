@@ -26,8 +26,6 @@ The left side lists the types of data. Select one to display its table. The menu
 | **Stereonet > User data** | Points, planes, and means that you added |
 | **Stereonet > Density** | Density maps |
 
-The **Main > History** item has no content in ColtopGIS 1.2.
-
 To sort a table of dips, families, or stereonet data, click the header of a column. Click it again to reverse the order.
 
 ## Dip
@@ -52,7 +50,7 @@ Columns: **Id**, **Family**, and **Description**.
 | **Polygons > Select** | Selects the rows of the table on the map |
 | **Polygons > Change Family...** | Moves polygons to another family |
 | **Polygons > Edit Description...** | Changes the description of a polygon |
-| **Polygons > Compute dips...** | [Creates the dips](../guides/draw-polygons.md#compute-the-dips-inside-a-polygon) inside the polygons |
+| **Polygons > Compute dips...** | [Creates dips](../guides/draw-polygons.md#compute-the-dips-inside-a-polygon) at regular intervals inside the polygons |
 | **Polygons > Export...** | Saves all the polygons to a shapefile |
 
 ## Families

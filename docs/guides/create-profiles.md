@@ -36,13 +36,13 @@ The profile window shows one colored line for each raster, with a legend. Use th
 
 ## Step 3: Export the profile
 
-1. Keep the line selected, and its layer selected in the table of contents.
-2. Select **Structural Analysis > Profile > Export...**.
-3. In **Source**, select the rasters to export.
-4. In **Output**, choose a folder and enter a name.
-5. Confirm.
+The export contains all the rasters of the profile window.
 
-ColtopGIS creates an Excel file with one sheet for each raster:
+1. In the profile window, select **Actions > Export...** or press ++ctrl+e++.
+2. Choose a folder and enter a name.
+3. Confirm.
+
+ColtopGIS creates an Excel file (`.xlsx`) with one sheet for each raster:
 
 | Column | Content |
 | --- | --- |
@@ -51,8 +51,6 @@ ColtopGIS creates an Excel file with one sheet for each raster:
 | `Z` | Elevation. The cell is empty where the raster has no data. |
 
 The distance between two points depends on the cell size of the raster.
-
-<!-- TODO: Verify the file extension of the exported spreadsheet. -->
 
 ## Messages
 

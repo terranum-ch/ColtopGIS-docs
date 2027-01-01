@@ -42,6 +42,12 @@ nav = [
       { "Navigate the map" = "guides/navigate-the-map.md" },
       { "Style layers" = "guides/style-layers.md" },
     ] },
+    { "Terrain models and rasters" = [
+      { "Merge terrain models" = "guides/merge-terrain-models.md" },
+      { "Reproject a raster" = "guides/reproject-a-raster.md" },
+      { "Create a hillshade" = "guides/create-a-hillshade.md" },
+      { "Swiss terrain models" = "guides/swiss-terrain-models.md" },
+    ] },
     { "Orientation maps" = [
       { "Build a Coltop raster" = "guides/build-a-coltop-raster.md" },
       { "Adjust the colors" = "guides/adjust-the-colors.md" },
@@ -63,11 +69,6 @@ nav = [
       { "Export a stereonet" = "guides/export-a-stereonet.md" },
       { "Create terrain profiles" = "guides/create-profiles.md" },
     ] },
-    { "DEM" = [
-      { "Merge terrain models" = "guides/merge-terrain-models.md" },
-      { "Swiss terrain models" = "guides/swiss-terrain-models.md" },
-      { "Create a Hillshade" = "guides/create-a-hillshade.md" },
-    ] },
   ] },
   { "Reference" = [
     "reference/index.md",
@@ -77,6 +78,10 @@ nav = [
     { "Preferences" = "reference/preferences.md" },
     { "Supported formats" = "reference/supported-formats.md" },
     { "Keyboard shortcuts" = "reference/keyboard-shortcuts.md" },
+    { "About ColtopGIS" = [
+      { "Changelog" = "reference/changelog.md" },
+      { "History" = "reference/history.md" },
+    ] },
   ] },
 ]
 

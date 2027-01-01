@@ -7,7 +7,7 @@ hide:
 
 # ColtopGIS documentation
 
-ColtopGIS is a desktop geographic information system (GIS) for analyzing the shape of terrain. It turns a digital terrain model (DTM) into a color map in which every color stands for one orientation in space. On that map, you can recognize the faces of a rock slope, measure their dip, sort them into families, and plot them on a stereonet.
+ColtopGIS is a desktop geographic information system (GIS) for analyzing the shape of terrain. It turns a digital elevation model (DEM) into a color map in which every color stands for one orientation in space. On that map, you can recognize the faces of a rock slope, measure their dip, sort them into families, and plot them on a stereonet.
 
 [Start the tutorial](getting-started/quick-start.md){ .md-button .md-button--primary }
 [Discover the application](getting-started/application-overview.md){ .md-button }
@@ -30,7 +30,7 @@ ColtopGIS is a desktop geographic information system (GIS) for analyzing the sha
 
     ---
 
-    Follow short procedures for one task at a time: build a raster, measure dips, export a stereonet.
+    Follow short procedures for one task at a time: merge or reproject terrain models, build a Coltop raster, measure dips, export a stereonet.
 
     [Browse the guides](guides/index.md)
 

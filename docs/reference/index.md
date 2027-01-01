@@ -13,6 +13,11 @@ Use these pages to look up a precise piece of information.
 - [Supported formats](supported-formats.md): the files that you can read and create.
 - [Keyboard shortcuts](keyboard-shortcuts.md): the shortcuts for each window.
 
+## About ColtopGIS
+
+- [Changelog](changelog.md): what is new in each version.
+- [History](history.md): the origin of the project and the Beta versions.
+
 ## Related topics
 
 - [How-to guides](../guides/index.md)

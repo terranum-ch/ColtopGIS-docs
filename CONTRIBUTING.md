@@ -41,7 +41,7 @@ Use the exact names of the interface, even when they contain a spelling mistake,
 | Use | Don't use |
 | --- | --- |
 | Coltop raster | C2D file, orientation raster |
-| terrain model, DTM (in interface names) | DEM |
+| terrain model, DEM (in interface names) | DTM, MNT |
 | cell | pixel (except for images) |
 | dip direction | azimuth, aspect |
 | family | set, group (for the feature) |

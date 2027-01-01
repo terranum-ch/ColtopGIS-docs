@@ -72,6 +72,17 @@ To switch between the lower and the upper hemisphere, use the [project settings]
 
 The stereonet highlights the same dips.
 
+## Select dips on the stereonet
+
+In the stereonet window:
+
+- Click a point to select its dip.
+- Drag a rectangle to select several dips.
+- Hold ++shift++ to add dips to the current selection.
+- Click an empty area to clear the selection.
+
+The same dips are selected on the map and in the Data Manager.
+
 ## Related topics
 
 - [Add points, planes, and means](add-stereonet-data.md)

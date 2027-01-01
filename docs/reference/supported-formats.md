@@ -15,7 +15,7 @@ flowchart LR
     C[Shapefiles] --> P
     D[CSV files] --> P
     P --> E[Coltop rasters]
-    P --> F[Color GeoTIFF images]
+    P --> F[GeoTIFF rasters and images]
     P --> G[Shapefiles]
     P --> H[Stereonet images]
     P --> I[Profile spreadsheets]
@@ -55,7 +55,10 @@ A terrain model must also meet the [conditions](../guides/build-a-coltop-raster.
 | Dips | Point shapefile (`.shp`), clipboard | [Export dips and polygons](../guides/export-dips-and-polygons.md) |
 | Polygons | Polygon shapefile (`.shp`) | [Export dips and polygons](../guides/export-dips-and-polygons.md) |
 | Profile line | Line shapefile (`.shp`) | [Create terrain profiles](../guides/create-profiles.md) |
-| Profile | Excel spreadsheet | [Create terrain profiles](../guides/create-profiles.md) |
+| Merged terrain model | GeoTIFF (`.tif`) | [Merge terrain models](../guides/merge-terrain-models.md) |
+| Reprojected raster | GeoTIFF (`.tif`) | [Reproject a raster](../guides/reproject-a-raster.md) |
+| Hillshade | GeoTIFF (`.tif`) | [Create a hillshade](../guides/create-a-hillshade.md) |
+| Profile | Excel spreadsheet (`.xlsx`) | [Create terrain profiles](../guides/create-profiles.md) |
 | Stereonet | PNG, JPEG, SVG | [Export a stereonet](../guides/export-a-stereonet.md) |
 
 ## Files made of several parts

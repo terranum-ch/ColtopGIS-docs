@@ -45,9 +45,13 @@ The files stay on your disk. The dip and polygon layers of the project are not i
 
 The table shows the path and file name of each layer.
 
+## Check the properties of a layer
+
+In the table of contents, right-click the layer and select **Properties...**. The window shows the file, format, coordinate system, and extent. It also shows the size, data type, and pixel size of a raster, or the number of features and the attributes of a shapefile.
+
 ## Notes and limitations
 
-- All the layers must use the same coordinate system.
+- All the layers must use the same coordinate system. ColtopGIS shows a warning if a new layer uses a different one. You can [reproject a raster](reproject-a-raster.md), but not a shapefile.
 - If you move a file after you link it, the project can't find it. Return the file to its previous location, or link it again.
 
 ## Related topics

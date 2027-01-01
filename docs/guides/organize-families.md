@@ -33,7 +33,7 @@ ColtopGIS also adds a layer for the family to the stereonet.
 2. Next to **Active familly**, click **Change...**.
 3. Select the family, then confirm.
 
-New dips, new polygons, and imported data go to this family.
+New dips and polygons go to this family. When you import data, ColtopGIS proposes this family, and you can choose another one.
 
 ## Move existing data to another family
 

@@ -26,11 +26,11 @@ To bulk download the tiles, you can use the following command in a terminal:
 === "Windows PowerShell"
 
     ```powershell
-    New-Item -ItemType Directory -Force -Path MNT | Out-Null
+    New-Item -ItemType Directory -Force -Path DEM | Out-Null
     
     Get-Content .\FILENAME.csv | ForEach-Object {
         if ($_ -match 'https://[^";,\s]+') {
-            curl.exe -fL -C - --retry 3 --output-dir MNT -O $Matches[0]
+            curl.exe -fL -C - --retry 3 --output-dir DEM -O $Matches[0]
         }
     }
     ```

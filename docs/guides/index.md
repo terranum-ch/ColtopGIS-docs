@@ -13,6 +13,15 @@ Each guide explains how to complete one task. If you want to see how the tasks f
 - [Navigate the map](navigate-the-map.md)
 - [Style layers](style-layers.md)
 
+## Terrain models and rasters
+
+Prepare your data before you build an orientation map.
+
+- [Merge terrain models](merge-terrain-models.md)
+- [Reproject a raster](reproject-a-raster.md)
+- [Create a hillshade](create-a-hillshade.md)
+- Example: [Swiss terrain models](swiss-terrain-models.md)
+
 ## Orientation maps
 
 - [Build a Coltop raster](build-a-coltop-raster.md)
@@ -36,9 +45,3 @@ Each guide explains how to complete one task. If you want to see how the tasks f
 - [Create a density map](create-a-density-map.md)
 - [Export a stereonet](export-a-stereonet.md)
 - [Create terrain profiles](create-profiles.md)
-
-## DEM
-
-- [Merge terrain models](merge-terrain-models.md)
-- Example: [Swiss terrain models](swiss-terrain-models.md)
-- [Create a Hillshade](create-a-hillshade.md)

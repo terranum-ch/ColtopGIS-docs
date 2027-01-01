@@ -51,6 +51,7 @@ The shortcuts that consist of a single letter work when the map is active. Click
 | --- | --- |
 | ++ctrl+shift+e++ | Export the stereonet |
 | ++ctrl+i++ | Open the settings of the stereonet |
+| ++shift++ + click or drag | Add dips to the selection |
 | ++ctrl+w++ | Close the window |
 
 ## Data Manager
@@ -63,6 +64,7 @@ The shortcuts that consist of a single letter work when the map is active. Click
 
 | Shortcut | Action |
 | --- | --- |
+| ++ctrl+e++ | Export the profile |
 | ++z++ | Zoom tool |
 | ++h++ | Pan tool |
 | ++ctrl+0++ | Zoom to fit |

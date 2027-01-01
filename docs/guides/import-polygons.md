@@ -15,9 +15,9 @@ Import the polygons of a shapefile to use them in your analysis, for example to 
 
 ## Import the file
 
-1. Select **Display > Inspector** and check the **Active familly**. All the imported polygons go to this family.
-2. Select **Data > Import Polygons...**.
-3. Select a polygon shapefile (`.shp`), then open it.
+1. Select **Data > Import Polygons...**.
+2. Select a polygon shapefile (`.shp`), then open it.
+3. In **Add polygons to**, select the family for the polygons, then confirm. ColtopGIS proposes the active family.
 
 ## Expected results
 

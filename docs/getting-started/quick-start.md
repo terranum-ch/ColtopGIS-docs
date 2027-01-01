@@ -15,7 +15,7 @@ In this tutorial, you turn a terrain model into an orientation map, measure a fe
 
     A terrain model of a few million cells is large enough to learn with, and it is quick to process.
 
-The terrain model must use projected coordinates. If its coordinates are in degrees, convert it with another GIS application first.
+The terrain model must use projected coordinates. If its coordinates are in degrees, [reproject it](../guides/reproject-a-raster.md) first. If it consists of several tiles, [merge them](../guides/merge-terrain-models.md).
 
 ## Overview of the workflow
 
@@ -48,15 +48,18 @@ The title bar shows the name of the project. The project file has the extension 
 ## Step 2: Build the Coltop raster
 
 1. Select **Structural Analysis > Coltop > Build Raster...**.
-2. In **DTM File**, select `terrain.tif`.
-3. In **Coltop File**, choose a folder and enter the name `terrain-coltop`.
-4. Leave the algorithm set to **Sharp (Zevenbergen)**.
-5. Leave **Add file to display** selected.
+2. In **Input DEM**, next to **Open**, select `terrain.tif`.
+3. Leave the algorithm set to **Sharp (Zevenbergen)**.
+4. Leave **Add file to display** selected.
+5. In **Coltop File**, choose a folder and enter the name `terrain-coltop`.
 6. Click **Build**.
 
 ColtopGIS computes the raster and adds `terrain-coltop.c2d` to the map.
 
-![Build Coltop Raster dialog with the DTM file, the Coltop file, the Sharp (Zevenbergen) algorithm, and Add file to display selected](../assets/screenshots/build-raster-dialog.png){ width=70% }
+<!-- TODO SCREENSHOT:
+Build Raster dialog with terrain.tif selected in Input DEM and terrain-coltop.c2d in Output.
+Expected filename: assets/screenshots/build-raster-dialog.png (replaces the previous version)
+-->
 
 ## Step 3: Read the map
 

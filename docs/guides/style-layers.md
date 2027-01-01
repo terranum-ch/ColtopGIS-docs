@@ -8,11 +8,27 @@ Change the way layers look from the table of contents. The available options dep
 
 ## Show, hide, and reorder layers
 
-- To show or hide a layer, click the symbol next to its name.
+- To show or hide a layer, select or clear its check box.
 - To change the drawing order, drag the layer up or down. The layer at the top of the list is drawn over the others.
-- To gather layers in a group, right-click in the table of contents and select **Add Group**, then drag the layers into it.
 
-<!-- TODO: Verify that groups are saved with the project, and the drawing order of the table of contents. -->
+The icon next to the name shows the type of layer, such as points, polygons, an image, a terrain model, or a Coltop raster.
+
+## Organize layers in groups
+
+1. Right-click in the table of contents and select **Add Group**.
+2. Drag the layers into the group.
+
+Groups are saved with the project. To change a group, right-click it:
+
+| Command | Effect |
+| --- | --- |
+| **Rename Group** | Changes the name of the group |
+| **Remove Group (keep layers)** | Removes the group, but not its layers |
+| **Set Transparency...** | Changes the transparency of all the layers in the group |
+
+To hide all the layers of a group, clear its check box. The check boxes of the layers don't change, so each layer returns to its previous state when you show the group again.
+
+To take a layer out of a group, drag it to the empty area of the table of contents.
 
 ## Make a layer transparent
 

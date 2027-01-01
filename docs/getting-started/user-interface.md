@@ -24,7 +24,7 @@ ColtopGIS has one main window, which shows the map, and several smaller windows 
 | Menu | What you find in it |
 | --- | --- |
 | **Project** | Create, open, and save projects, and change the project settings. |
-| **Data** | Link and unlink layers, and import points and polygons. |
+| **Data** | Link and unlink layers, merge and reproject rasters, create hillshades, and import points and polygons. |
 | **Selection** | Select features and clear the selection. |
 | **View** | Move around the map. |
 | **Structural Analysis** | Build rasters, draw dips and polygons, and create profiles. |
@@ -41,7 +41,8 @@ The table of contents lists the layers in drawing order. Use it to:
 
 - show or hide a layer
 - change the order of the layers by dragging them
-- open the context menu of a layer, which contains its [style options](../guides/style-layers.md)
+- [organize the layers in groups](../guides/style-layers.md#organize-layers-in-groups)
+- open the context menu of a layer, which contains its [style options](../guides/style-layers.md) and its [properties](../guides/link-layers.md#check-the-properties-of-a-layer)
 
 Each project contains one dip layer and one polygon layer in addition to the files that you link.
 
@@ -54,6 +55,7 @@ You can also drag files from your file manager to the table of contents to link 
 | Coordinates | The position of the pointer, in map coordinates. |
 | Selection | The number of selected features. |
 | Terrain values | The dip, dip direction, and altitude under the pointer. The values come from the active Coltop raster. |
+| Version | The version of ColtopGIS. |
 
 ## Other windows
 

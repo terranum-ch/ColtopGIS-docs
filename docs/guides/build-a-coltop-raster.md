@@ -12,7 +12,7 @@ You need a terrain model that has:
 
 - one band of elevation values, without a color table
 - a position and a cell size
-- projected coordinates, not degrees
+- projected coordinates, not degrees. If needed, [reproject it](reproject-a-raster.md) first.
 - north at the top, without rotation
 - at least 3 × 3 cells
 
@@ -21,14 +21,16 @@ The file can be a GeoTIFF, a JPEG, an Esri binary grid, an Esri ASCII grid, or a
 ## Build the raster
 
 1. Select **Structural Analysis > Coltop > Build Raster...**.
-2. In **DTM File**, select the terrain model.
-3. In **Coltop File**, choose where to save the result. ColtopGIS adds the extension `.c2d`.
-4. Select an algorithm.
+2. In **Input DEM**, choose the terrain model:
+    - In **Select**, choose a terrain model that is already in the project.
+    - In **Open**, browse to a file that isn't in the project.
+3. In **Options**, select an algorithm.
+4. In **Coltop File**, choose where to save the result. ColtopGIS adds the extension `.c2d`.
 5. Click **Build**. The button is available when both files are set.
 
 <!-- TODO SCREENSHOT:
-Build Raster dialog with the DTM and Coltop files selected.
-Expected filename: assets/screenshots/build-raster-dialog.png
+Build Raster dialog with a terrain model of the project selected in Input DEM.
+Expected filename: assets/screenshots/build-raster-dialog.png (replaces the previous version)
 -->
 
 !!! warning "Existing files are replaced"
@@ -39,11 +41,11 @@ Expected filename: assets/screenshots/build-raster-dialog.png
 
 | Option | Default | Description |
 | --- | --- | --- |
-| **DTM File** | None | Terrain model to analyze |
+| **Select** | First terrain model of the project | Terrain model of the project to analyze. The list contains the rasters with one band, except 8-bit images. |
+| **Open** | None | Terrain model file to analyze. It replaces the choice in **Select**. |
+| **Algorithm** | **Sharp (Zevenbergen)** | **Sharp (Zevenbergen)** keeps more detail, and **Soft (Horn)** smooths small variations. |
+| **Add file to display** | On | Links the new raster to the project |
 | **Coltop File** | None | Coltop raster to create |
-| **Sharp (Zevenbergen)** | Selected | Keeps more detail |
-| **Soft (Horn)** | Not selected | Smooths small variations |
-| **Add file to display** | Selected | Links the new raster to the project |
 
 ### Choose an algorithm
 
@@ -67,11 +69,12 @@ ColtopGIS checks the terrain model first. If the file isn't suitable, a message 
 | The file has several bands or a color table | The file is probably an image. Use the elevation file. |
 | The file has no position | Use a file that contains georeferencing information. |
 | The terrain model is rotated | Convert it to a north-up raster with another GIS application. |
-| The coordinates are in degrees | Convert it to a projected coordinate system with another GIS application. |
+| The coordinates are in degrees | [Reproject it](reproject-a-raster.md) to a projected coordinate system. |
 | The file contains no valid elevation | Check that you selected the correct file. |
 
 ## Related topics
 
 - [Adjust the colors](adjust-the-colors.md)
 - [Measure dips](measure-dips.md)
+- [Merge terrain models](merge-terrain-models.md)
 - [Supported formats](../reference/supported-formats.md)

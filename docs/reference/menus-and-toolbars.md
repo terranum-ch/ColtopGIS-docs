@@ -26,6 +26,9 @@ On macOS, press ++cmd++ instead of ++ctrl++.
 | --- | --- | --- |
 | **Link data...** | ++ctrl+o++ | [Adds files](../guides/link-layers.md) to the project |
 | **Unlink data...** | ++ctrl+w++ | Removes layers from the project, without deleting the files |
+| **Merge DEM...** | | [Combines terrain models](../guides/merge-terrain-models.md) into one file |
+| **Reproject raster...** | | [Converts a raster](../guides/reproject-a-raster.md) to another coordinate system |
+| **Create Hillshade...** | | [Creates a shaded relief](../guides/create-a-hillshade.md) from a terrain model |
 | **Import Points...** | | [Imports dips](../guides/import-dips.md) from a CSV file or a shapefile |
 | **Import Polygons...** | | [Imports polygons](../guides/import-polygons.md) from a shapefile |
 
@@ -63,8 +66,7 @@ On macOS, press ++cmd++ instead of ++ctrl++.
 | Command | Shortcut | Description |
 | --- | --- | --- |
 | **Create polyline...** | | [Draws the line](../guides/create-profiles.md) of a profile |
-| **View...** | ++ctrl+v++ | Shows the profile of the selected line |
-| **Export...** | | Saves the profile to a spreadsheet |
+| **View...** | ++ctrl+v++ | Shows the profile of the selected line. You can [export it](../guides/create-profiles.md#step-3-export-the-profile) from the profile window. |
 
 ## Display
 
@@ -81,11 +83,9 @@ On macOS, press ++cmd++ instead of ++ctrl++.
 | Command | Description |
 | --- | --- |
 | **About** | Shows the version. On macOS, this command is in the **ColtopGIS** menu. |
-| **User Manual** | Opens the manual in your web browser |
-| **Website** | Opens the ColtopGIS website in your web browser |
+| **User Manual** | Opens this documentation in your web browser |
+| **Website** | Opens the [Terranum website](https://www.terranum.ch/) in your web browser |
 | **Check for updates** | Has no effect in ColtopGIS 1.2 |
-
-<!-- TODO: Verify the web pages that the User Manual and Website commands open. -->
 
 ## Toolbar
 

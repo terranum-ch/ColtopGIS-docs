@@ -21,21 +21,17 @@ Each item has a `TODO: Verify` comment in the page. List them with `grep -rn "TO
 
 ### Before the first publication
 
-- [ ] Official download page and type of package for each operating system (`getting-started/installation.md`)
+- [ ] Official download page (`getting-started/installation.md`)
 - [ ] Windows installation steps (`getting-started/installation.md`)
-- [ ] macOS package, signature, and notarization (`getting-started/installation.md`)
-- [ ] Linux package and installation (`getting-started/installation.md`)
-- [ ] Web pages opened by **User Manual** and **Website** (`reference/menus-and-toolbars.md`)
+- [ ] Origin of the project, organizations, and publications to cite (`reference/history.md`)
+- [ ] Version number and date at the first release (`version.json`, `reference/changelog.md`)
 
 ### Behavior of the application
 
-- [ ] Layers that use different coordinate systems (`getting-started/application-overview.md`)
-- [ ] Saving of groups, and drawing order (`guides/style-layers.md`)
 - [ ] Polygons that belong to a removed family (`guides/organize-families.md`)
 - [ ] Separators and encodings of CSV files (`guides/import-dips.md`)
 - [ ] Coordinate system of exported shapefiles (`guides/export-dips-and-polygons.md`)
 - [ ] Background of exported SVG files (`guides/export-a-stereonet.md`)
-- [ ] File extension of the exported spreadsheet (`guides/create-profiles.md`)
 - [ ] Label of the exit command (`guides/manage-projects.md`)
 - [ ] Definition and range of the unimodal score (`concepts/stereonets.md`)
 - [ ] Effect of the **Units** preference (`reference/preferences.md`)
@@ -49,12 +45,13 @@ Save the files in `docs/assets/screenshots/`, then replace the comment in the pa
 
 - [x] `main-window-annotated.png`: `getting-started/user-interface.md`
 - [x] `coltop-raster-map.png`: `getting-started/quick-start.md`
-- [x] `build-raster-dialog.png`: `getting-started/quick-start.md`, `guides/build-a-coltop-raster.md`
+- [ ] `build-raster-dialog.png`: `getting-started/quick-start.md`, `guides/build-a-coltop-raster.md` (new dialog)
 - [x] `stereonet-first-cluster.png`: `getting-started/quick-start.md`
 - [x] `main-window-empty.png`: `getting-started/installation.md`
 
 ### Priority 2: main features
 
+- [ ] `reproject-raster.png`: `guides/reproject-a-raster.md`
 - [x] `measured-dips.png`: `guides/measure-dips.md`
 - [x] `stereonet-window.png`: `guides/display-a-stereonet.md`
 - [x] `project-settings.png`: `guides/adjust-the-colors.md`
@@ -74,11 +71,17 @@ Save the files in `docs/assets/screenshots/`, then replace the comment in the pa
 - [x] `main-toolbar.png`: `reference/menus-and-toolbars.md`
 - [x] `preferences-general.png`: `reference/preferences.md`
 
+### Screenshots to take again
+
+These images are displayed, but show an older interface:
+
+- [ ] `main-window-annotated.png`, `all-windows.png`, and the other images of the main window: icons of the layers in the table of contents
+- [ ] `create-a-hillshade.png`: corrected labels
+
 ## Features that need more explanation
 
 - Interpretation of the unimodal score
 - Web Map Services: how to create the XML file, and an example
-- Groups of layers in the table of contents
 - **Trend / Plunge** units of the stereonet, with an example
 - **Topographic Direction** layer: when to use it
 

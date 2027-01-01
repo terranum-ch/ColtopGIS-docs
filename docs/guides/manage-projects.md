@@ -32,10 +32,6 @@ On macOS, you can also double-click a `.c2p` file in the Finder.
 
 Save often. ColtopGIS writes your changes to the project file only when you save, and an asterisk (`*`) in the title bar reminds you of unsaved changes.
 
-!!! note "After you delete features"
-
-    Deleting dips doesn't always make the asterisk appear. Save the project after you delete dips, even if the title bar doesn't show it.
-
 ## Save a copy under another name
 
 1. Select **Project > Save as...** or press ++ctrl+shift+s++.

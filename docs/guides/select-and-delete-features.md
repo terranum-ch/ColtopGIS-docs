@@ -26,7 +26,7 @@ To clear the selection, select **Selection > Clear selection**.
 
 The features are now selected on the map. For dips, you can also double-click a row to add it to the map selection or to remove it. A check mark identifies the selected rows.
 
-If the stereonet is open, it highlights the selected dips. See [Stereonet settings](display-a-stereonet.md#change-the-projection-and-the-units).
+If the stereonet is open, it highlights the selected dips. You can also [select dips on the stereonet](display-a-stereonet.md#select-dips-on-the-stereonet). See [Stereonet settings](display-a-stereonet.md#change-the-projection-and-the-units).
 
 ## Delete dips or polygons
 

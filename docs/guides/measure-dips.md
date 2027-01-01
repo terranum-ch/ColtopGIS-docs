@@ -43,7 +43,7 @@ To characterize a rock face:
 3. Click 20 to 30 points spread over the area of uniform color.
 4. [Add the mean of the family](add-stereonet-data.md#add-the-mean-of-a-family) to the stereonet.
 
-To use all the cells of the face instead of a sample, [draw a polygon and compute its dips](draw-polygons.md#compute-the-dips-inside-a-polygon).
+To cover the whole face at regular intervals, [draw a polygon and compute its dips](draw-polygons.md#compute-the-dips-inside-a-polygon).
 
 ## Notes and limitations
 

@@ -18,6 +18,9 @@ ColtopGIS suits work in fields such as:
 
 ## What you can do
 
+Prepare terrain models
+:   [Merge tiles](../guides/merge-terrain-models.md), [reproject rasters](../guides/reproject-a-raster.md) to another coordinate system, and [create hillshades](../guides/create-a-hillshade.md).
+
 Map orientations
 :   [Build a Coltop raster](../guides/build-a-coltop-raster.md) from a terrain model, then [tune the colors](../guides/adjust-the-colors.md) to bring out the slopes that interest you.
 
@@ -59,8 +62,7 @@ For more detail, see [Projects, layers, and data](../concepts/projects-layers-an
 
 ## Notes and limitations
 
-- ColtopGIS does not reproject data. All the layers of a project must use the same coordinate system.
-    <!-- TODO: Verify the behavior of layers that use different coordinate systems. -->
+- All the layers of a project must use the same coordinate system. ColtopGIS shows a warning if they differ, and doesn't align them. You can [reproject a raster](../guides/reproject-a-raster.md) to a new file.
 - A terrain model must use projected coordinates, for example in meters, and not degrees.
 - The interface is available in English only.
 

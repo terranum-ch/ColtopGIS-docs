@@ -30,6 +30,7 @@ Open <http://localhost:8000>. The page reloads when you save a file.
 ├── .github/workflows/documentation.yml   Validation and deployment
 ├── docs/                                 Content of the site
 │   ├── index.md                          Home page
+│   ├── version.json                      Latest version, read by the application
 │   ├── getting-started/                  First steps and quick start tutorial
 │   ├── concepts/                         Explanations
 │   ├── guides/                           One procedure per task
@@ -165,6 +166,23 @@ The [Zensical documentation](https://zensical.org/docs/) describes them all.
 Write in US English, address the reader as "you", and use the exact names of the interface. [CONTRIBUTING.md](CONTRIBUTING.md) contains the complete rules.
 
 ## Maintain the project
+
+### Publish a new version of ColtopGIS
+
+`docs/version.json` is published at <https://terranum-ch.github.io/ColtopGIS-docs/version.json>. The application can read it to find out whether a new version exists. Update it only when the installers are available:
+
+1. In `docs/reference/changelog.md`, complete the section of the version and replace "In development" with the date.
+2. In `docs/version.json`, set `version` to the complete number shown in the **About** dialog, and `release_date` to the date, such as `"2027-01-31"`. The date is `null` until the first release.
+3. Push to `main`. The file can stay in the cache of GitHub Pages for about 10 minutes.
+
+| Field | Content |
+| --- | --- |
+| `version` | Latest version, as `major.minor.build`. Compare the three numbers one by one, not as text. |
+| `release_date` | Date of the release (ISO 8601), or `null` |
+| `changelog_url` | Page that describes the changes |
+| `download_url` | Page that explains how to get and install the application |
+
+Don't rename or remove a field, or move the file: installed versions of the application depend on them. Adding a field is safe.
 
 ### Update the dependencies
 
